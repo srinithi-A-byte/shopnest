@@ -1,1 +1,7 @@
-*.db)
+node_modules/
+venv/
+.venv/
+__pycache__/
+.env
+instance/
+*.db
